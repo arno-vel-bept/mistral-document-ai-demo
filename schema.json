@@ -1,0 +1,30 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "schema": {
+      "properties": {
+        "language": {
+          "title": "Language",
+          "description": "The language of the document.",
+          "type": "string"
+        },
+        "job_titles": {
+          "title": "Job_Titles",
+          "description": "List of job titles found in the document.",
+          "type": "string"
+        },
+        "job_contents": {
+          "title": "Job_Contents",
+          "description": "List of job information found for each job title in the document. Contents can be anything from expected skills, human qualities, tasks one should perform on the job, compensation, locaton, etc. For each job title, there should be a job content entry.",
+          "type": "string"
+        }
+      },
+      "required": ["language", "job_titles", "job_contents"],
+      "title": "DocumentAnnotation",
+      "type": "object",
+      "additionalProperties": false
+    },
+    "name": "document_annotation",
+    "strict": true
+  }
+}

@@ -1,0 +1,42 @@
+[tool.poetry]
+name = "mistral-foundry"
+version = "0.1.0"
+description = "Reusable Mistral Document AI client for Azure Foundry"
+authors = []
+package-mode = false
+
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4"
+httpx = "~0.28"
+pydantic = "^2.0"
+
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8"
+pytest-asyncio = "^0.24"
+pytest-httpx = "^0.35"
+ruff = "^0.5"
+
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = ["-ra", "-q"]
+
+
+[tool.ruff]
+line-length = 100
+fix = true
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "B", "SIM", "RET", "RUF"]
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,32 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "schema": {
+      "properties": {
+        "language": {
+          "description": "The language of the document.",
+          "title": "Language",
+          "type": "string"
+        },
+        "job_titles": {
+          "description": "List of job titles found in the document. A job title is a title that is used to describe a person's occupation or profession.",
+          "items": { "type": "string" },
+          "title": "Job_Titles",
+          "type": "array"
+        },
+        "job_contents": {
+          "description": "List of job information found for each job title in the document.\nContents can be anything from expected skills, human qualities,\ntasks one should perform on the job, compensation, location, etc.\nFor each job title, there should be a job content entry.",
+          "items": { "type": "string" },
+          "title": "Job Contents",
+          "type": "array"
+        }
+      },
+      "required": ["language", "job_titles", "job_contents"],
+      "title": "Document",
+      "type": "object",
+      "additionalProperties": false
+    },
+    "name": "document_annotation",
+    "strict": true
+  }
+}

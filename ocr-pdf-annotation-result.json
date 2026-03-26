@@ -1,0 +1,17 @@
+{
+  "language": "fr",
+  "job_titles": [
+    "Data Analyst",
+    "Chef de projet IT",
+    "Responsable Marketing",
+    "D\u00e9veloppeur Web Full Stack",
+    "Consultant RH"
+  ],
+  "job_contents": [
+    "Collecter, nettoyer et mod\u00e9liser des donn\u00e9es multi-sources (CRM, web, ERP, logs). Concevoir des tableaux de bord performants (Power BI/Tableau) et des rapports automatis\u00e9s. Construire des analyses exploratoires et pr\u00e9dictives (segmentation, churn, scoring). Collaborer avec Sales, Marketing et Op\u00e9rations pour transformer les r\u00e9sultats en actions. Mettre en place des m\u00e9triques, KPIs et data quality checks continus.",
+    "Piloter le scope, les risques, le budget, et le planning (MS Project/Jira). Animer les rituels (daily, sprint review, comit\u00e9s) et assurer la synchronisation des streams. Coordonner int\u00e9gration, s\u00e9curit\u00e9, et data pour des d\u00e9ploiements sans rupture. Cadrer les besoins m\u00e9tiers, r\u00e9diger livrables (SFD, DCD), et garantir les tests/recettes. Conduire le changement (communication, supports, formation, adoption).",
+    "Strat\u00e9gie 360\u00b0 : brand, acquisition, contenu, CRM. Pilotage des campagnes (Meta/Google/Influence) et optimisation data-driven. Own des KPIs : traffic, conversion, CAC, LTV, ROAS, NPS. Management d'une \u00e9quipe 4\u20136 personnes + agences partenaires. Veille, tests A/B, growth sprints, et scaling des best practices.",
+    "D\u00e9velopper des features end-to-end (React/Node) avec tests auto. Am\u00e9liorer la performance (Core Web Vitals) et la DX (CI rapide). Concevoir APIs scalables, observabilit\u00e9 (logs, traces, metrics). Participer au product discovery (inception, prototypes, user interviews). S\u00e9curit\u00e9 by design (OWASP, auth, permissions).",
+    "R\u00e9aliser des diagnostics RH (process, outils, data, culture). Construire plans de formation et parcours talents (onboarding \u00e0 leadership). D\u00e9ployer SIRH/ATS avec adoption (process, KPIs, conduite du changement). Coacher managers sur feedback, objectifs, et performance \u00e9quitable. Concevoir politiques RH conformes (diversit\u00e9, r\u00e9mun\u00e9ration, hybrid work)."
+  ]
+}
